@@ -2,15 +2,12 @@ class Ton < Formula
   desc "A collection of The Open Network core software and utilities."
   homepage "http://github.com/ton-blockchain/ton"
 
-  if Hardware::CPU.arm?
-    url "https://github.com/ton-blockchain/homebrew-ton/releases/latest/download/ton-brew-arm64.tar.gz"
-    sha256 "93a76c5961ea06abf7d8db9bdadb1c1ad3240a58bdd76b5a3a11504adeed38e5" #arm64
-  else
-    url "https://github.com/ton-blockchain/homebrew-ton/releases/latest/download/ton-brew-x86-64.tar.gz"
-    sha256 "7cd750b1877d49c331c5114c4934b6e476b321e24d34f966fc3ebcb5779424db" #amd64
-  end
-
+  url "https://github.com/ton-blockchain/homebrew-ton/releases/download/v2026.11/ton-brew-arm64.tar.gz"
+  sha256 "93a76c5961ea06abf7d8db9bdadb1c1ad3240a58bdd76b5a3a11504adeed38e5"
   license "LGPL-2.0-only"
+
+  depends_on :macos
+  depends_on arch: :arm64
 
   def install
     bin.install Dir["bin/*"]

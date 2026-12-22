@@ -1,6 +1,6 @@
 # TON Blockchain Homebrew Tap
 
-This repository is a Homebrew tap for TON Blockchain, providing simple and seamless installation of TON on macOS using Homebrew. 
+This repository is a Homebrew tap for TON Blockchain on macOS with Apple Silicon (ARM64).
 
 The TON Blockchain project aims to create a new generation of blockchain, providing fast, secure, scalable and user-friendly solutions for digital assets, smart contracts, and decentralized applications.
 
