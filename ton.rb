@@ -2,8 +2,8 @@ class Ton < Formula
   desc "A collection of The Open Network core software and utilities."
   homepage "http://github.com/ton-blockchain/ton"
 
-  url "https://github.com/ton-blockchain/homebrew-ton/releases/download/v2026.11/ton-brew-arm64.tar.gz"
-  sha256 "93a76c5961ea06abf7d8db9bdadb1c1ad3240a58bdd76b5a3a11504adeed38e5"
+  url "https://github.com/ton-blockchain/homebrew-ton/releases/download/v2026.12/ton-brew-arm64.tar.gz"
+  sha256 "2bbbf766ce2cd85e0285ca108761e8c3fe044ffb1f1e9f2994680475b03dcfb8"
   license "LGPL-2.0-only"
 
   depends_on :macos
